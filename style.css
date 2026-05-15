@@ -1,0 +1,52 @@
+body {
+    background: linear-gradient(to right, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.game-title {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.game-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+canvas {
+    background-color: #000;
+    border: 5px solid white;
+    border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+}
+
+.score-board {
+    font-size: 1.5rem;
+}
+.game-over {
+    background-color: rgba(255, 0, 0, 0.2);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#restartBtn {
+    padding: 10px 20px;
+    font-size: 18px;
+}
+
+@media (max-width: 576px) {
+    canvas {
+        width: 300px;
+        height: 300px;
+    }
+     .game-title {
+        font-size: 2rem;
+    }
+}
